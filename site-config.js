@@ -182,7 +182,7 @@ window.IRIS_SITE_CONFIG = {
     },
     {
       id: 'altai-eagles',
-      image: 'images/culture_eagle_hunter_altai_1793030054485.jpg',
+      image: 'images/altai_eagle_hunters.jpg',
       coords: '49.146° N, 87.818° E',
       region: { en: 'Western Altai', ja: '西アルタイ山脈', mn: 'Баруун Алтай' },
       title: {
@@ -195,7 +195,7 @@ window.IRIS_SITE_CONFIG = {
         ja: '4,000m級の氷河峰と、4,000年受け継がれるカザフ族の伝統的な鷹狩り。',
         mn: 'Мөнх цаст 4000м оргилууд ба 4000 жилийн түүхтэй бүргэдийн ангийн өв соёл.'
       },
-      alt: 'Kazakh eagle hunter on horseback holding a golden eagle in the rugged Altai mountains'
+      alt: 'Four Kazakh eagle hunters on horseback across the golden steppe of Western Altai'
     },
     {
       id: 'ger-hearth',
@@ -334,7 +334,7 @@ window.IRIS_SITE_CONFIG = {
         ja: 'モンゴル最高峰のフィティン峰（4,374m）を擁する西アルタイの秘境。バヤン・ウルギー県では、カザフ族の遊牧民がユネスコ無形文化遺産にも登録された「騎馬イヌワシ狩猟」の伝統を今なお受け継ぎ、氷河谷を駆け抜けます。',
         mn: 'Баруун Монголын Алтай Таван Богдын мөнх цаст ноён оргил Хүйтэн (4374м) сүндэрлэдэг. Баян-Өлгий аймагт казах түмэн морин дээрээс сургасан бүргэдээр ан хийх ЮНЕСКО-д бүртгэгдсэн эртний соёлоо хадгалан амьдарч байна.'
       },
-      image: 'images/culture_eagle_hunter_altai_1793030054485.jpg',
+      image: 'images/altai_eagle_hunters.jpg',
       highlights: {
         en: [
           'Meeting authentic Berkutchi Kazakh golden eagle masters',
