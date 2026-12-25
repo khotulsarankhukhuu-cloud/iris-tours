@@ -1,0 +1,8 @@
+{
+  "name": "GoMongolia - Mongolia Tourism & Expedition Portal",
+  "description": "Authentic Mongolian travel portal featuring curated expeditions, Gobi and Altai guides, interactive itinerary builder, nomadic culture guide, and ready-to-use Google Sites embed kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
